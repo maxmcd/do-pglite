@@ -1,0 +1,30 @@
+{
+  "name": "do-pglite",
+  "version": "1.0.0",
+  "description": "PGlite filesystem backed by Cloudflare Durable Objects SQLite storage",
+  "main": "src/worker.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run tests/worker.test.ts",
+    "test:watch": "vitest --watch tests/worker.test.ts",
+    "test:integration": "vitest run tests/worker.test.ts",
+    "test:old": "vitest run tests/integration.test.ts",
+    "build": "tsc --noEmit",
+    "example": "tsx src/example.ts"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@electric-sql/pglite": "0.2.17"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.8.68",
+    "@cloudflare/workers-types": "^4.20241218.0",
+    "@types/node": "^20.17.6",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.9",
+    "wrangler": "^4.33.1"
+  }
+}

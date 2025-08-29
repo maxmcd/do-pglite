@@ -1,0 +1,4 @@
+name = "test-pglite-simple"
+main = "src/test-simple.ts"
+compatibility_date = "2024-12-18"
+compatibility_flags = ["nodejs_compat"]

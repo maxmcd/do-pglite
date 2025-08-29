@@ -1,0 +1,21 @@
+name = "do-pglite"
+main = "src/worker.ts"
+compatibility_date = "2024-01-01"
+
+[build]
+command = ""
+
+[durable_objects]
+bindings = [
+  { name = "PG_DO", class_name = "PgDo" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["PgDo"]
+
+[env.production]
+name = "do-pglite-prod"
+
+[env.staging]
+name = "do-pglite-staging"
